@@ -1,0 +1,20 @@
+{
+  "name": "moltbook-agent",
+  "version": "1.0.0",
+  "description": "AI Agent untuk Moltbook - powered by OpenRouter & GPT-4o",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
